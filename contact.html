@@ -3,7 +3,7 @@
 <html>
 <head>
 	<meta charset="UTF-8">
-	<title>Staff Application - Summer Camp Website Template</title>
+	<title>Contact - Summer Camp Website Template</title>
 	<link rel="stylesheet" href="css/style.css" type="text/css">
 </head>
 <body>
@@ -23,10 +23,10 @@
 				<li>
 					<a href="blog.html"><span>B</span>log</a>
 				</li>
-				<li class="selected">
+				<li>
 					<a href="staff.html"><span>S</span>taff</a>
 				</li>
-				<li>
+				<li class="selected">
 					<a href="contact.html"><span>C</span>ontact</a>
 				</li>
 			</ul>
@@ -38,60 +38,46 @@
 		</div>
 	</div>
 	<div class="body">
-		<div class="applications">
+		<div class="contact">
 			<div>
 				<div>
-					<div class="application">
-						<h2>STAFF APPLICATION</h2>
+					<div class="contact">
+						<h2>SUMMER CAMP INFO</h2>
+						<div class="address">
+							<span><span>A</span>ddress:</span>
+							<p>
+								1234 Nowhere County, Highway 56, Nowhereland, Nowhere 78910
+							</p>
+							<span><span>P</span>hone <span>N</span>umber:</span>
+							<p>
+								1-800-999-9999 or 1-800-111-1111
+							</p>
+							<span><span>F</span>ax <span>N</span>umber:</span>
+							<p>
+								1-800-222-2222
+							</p>
+						</div>
+						<h3><span>F</span>or <span>A</span>ny <span>I</span>nquiries, <span>P</span>lease <span>F</span>ill <span>o</span>ut <span>T</span>he <span>F</span>orm <span>B</span>elow.</h3>
 						<form action="index.html">
-							<div>
-								<table>
-									<tr>
-										<td><label for="name"><span>N</span>ame:</label></td>
-										<td><input type="text" id="name"></td>
-									</tr>
-									<tr>
-										<td><label for="nickname"><span>N</span>ickname:</label></td>
-										<td><input type="text" id="nickname"></td>
-									</tr>
-									<tr>
-										<td><label for="gender1"><span>G</span>ender:</label></td>
-										<td><input type="radio" name="gender" id="gender1" value="male">
-											<span>M</span>ale
-											<input type="radio" name="gender" id="gender2" value="female">
-											<span>F</span>emale </td>
-									</tr>
-									<tr>
-										<td><label for="position"><span>P</span>osition:</label></td>
-										<td><input type="text" id="position"></td>
-									</tr>
-									<tr>
-										<td><label for="address"><span>A</span>ddress:</label></td>
-										<td><textarea name="address" id="address" cols="30" rows="5"></textarea></td>
-									</tr>
-								</table>
-							</div>
-							<div>
-								<table>
-									<tr>
-										<td><label for="birthdate"><span>B</span>irthdate:</label></td>
-										<td><input type="text" id="birthdate"></td>
-									</tr>
-									<tr>
-										<td><label for="age"><span>A</span>ge:</label></td>
-										<td><input type="text" id="age"></td>
-									</tr>
-									<tr>
-										<td><label for="phone-number"><span>P</span>hone <span>N</span>um.:</label></td>
-										<td><input type="text" id="phone-number"></td>
-									</tr>
-									<tr>
-										<td><label for="email"><span>E</span>mail <span>A</span>dd:</label></td>
-										<td><input type="text" id="email"></td>
-									</tr>
-								</table>
-							</div>
-							<input type="submit" value="submit application" id="application-submit">
+							<table>
+								<tr>
+									<td><label for="name"><span>N</span>ame:</label></td>
+									<td><input type="text" id="name"></td>
+								</tr>
+								<tr>
+									<td><label for="email"><span>E</span>mail <span>A</span>ddress:</label></td>
+									<td><input type="text" id="email"></td>
+								</tr>
+								<tr>
+									<td><label for="subject"><span>S</span>ubject:</label></td>
+									<td><input type="text" id="subject"></td>
+								</tr>
+								<tr>
+									<td><label for="message"><span>M</span>essage:</label></td>
+									<td><textarea name="message" id="message" cols="30" rows="10"></textarea></td>
+								</tr>
+							</table>
+							<input type="submit" value="Send" id="submit">
 						</form>
 					</div>
 				</div>
